@@ -3,7 +3,7 @@ package lab03;
 public class Task5 {
 
     public static void main(String[] args) {
-        printResult(2.0, 5);   // приклад
+        printResult(2.0, 5);  
         printResult(1.0, 10);
         printResult(0.5, 3);
         printResult(-1.0, 5);  // помилка
@@ -33,3 +33,4 @@ public class Task5 {
         }
     }
 }
+
